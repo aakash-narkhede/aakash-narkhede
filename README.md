@@ -31,9 +31,9 @@ Explore my [public repositories](https://github.com/aakash-narkhede?tab=reposito
 ## Certifications & training
 
 - **eJPT — Junior Penetration Tester**, INE Security ([verify credential](https://certs.ine.com/aa47b53e-64f2-4acc-97da-93967e6f24fc#acc.TqvCDdk0))
-- Web Application Penetration Testing (WAPT) training
-- Certified Ethical Hacking Professional (CEHP) course
-- CCNA training
+- Web Application Penetration Testing (WAPT) training — [View certificate](https://drive.google.com/file/d/16g22GJq9yPWjgpRZwQUdTzxQTsEXITbx/view)
+- Certified Ethical Hacking Professional (CEHP) course — [View certificate](https://drive.google.com/file/d/1LUTe0sk6LZQq6zxcu7aqiDiEKnKV6yTN/view)
+- CCNA training — [View certificate](https://drive.google.com/file/d/1VvBsyDxLI0VyGLRp5a6DfRClZa9Q4HJI/view)
 
 I practice security testing only in authorized environments and focus on responsible vulnerability disclosure and remediation.
 
